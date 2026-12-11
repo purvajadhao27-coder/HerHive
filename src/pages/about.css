@@ -1,0 +1,165 @@
+
+/* Main About page */
+.about-page {
+  color: #42252b;
+  background: #fff8f4;
+}
+
+/* Hero section */
+.about-hero {
+  min-height: 350px;
+  padding: 90px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #f5e5dc, #fff8f4);
+}
+
+.about-subtitle,
+.section-label {
+  color: #a66b73;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.about-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(35px, 5vw, 55px);
+  color: #642b3b;
+  margin: 15px 0;
+}
+
+.about-hero p:last-child {
+  max-width: 600px;
+  line-height: 1.8;
+  color: #75565a;
+}
+
+/* Story section */
+.about-story {
+  max-width: 1150px;
+  margin: auto;
+  padding: 85px 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-story-content h2,
+.about-values h2,
+.about-cta h2 {
+  font-family: "Playfair Display", serif;
+  color: #642b3b;
+  font-size: 36px;
+  margin: 15px 0 22px;
+}
+
+.about-story-content p {
+  color: #755e60;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.about-story-image img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(66, 37, 43, 0.15);
+}
+
+/* Brand values section */
+.about-values {
+  padding: 75px 25px;
+  text-align: center;
+  background: #f5e5dc;
+}
+
+.values-grid {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.value-card {
+  background: #fff8f4;
+  padding: 35px 25px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(66, 37, 43, 0.12);
+}
+
+.value-card i {
+  font-size: 35px;
+  color: #a66b73;
+}
+
+.value-card h3 {
+  color: #642b3b;
+  margin: 18px 0 12px;
+  font-family: "Playfair Display", serif;
+}
+
+.value-card p {
+  color: #755e60;
+  line-height: 1.7;
+}
+
+/* Final call to action */
+.about-cta {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.about-cta p {
+  color: #755e60;
+  margin-bottom: 25px;
+}
+
+.about-shop-btn {
+  display: inline-block;
+  padding: 13px 30px;
+  color: white;
+  background: #642b3b;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.about-shop-btn:hover {
+  background: #8b4b5c;
+  color: white;
+  box-shadow: 0 7px 20px rgba(100, 43, 59, 0.25);
+}
+
+/* Responsive design for mobile */
+@media (max-width: 768px) {
+  .about-story {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-story-image img {
+    height: 300px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-story-content h2,
+  .about-values h2,
+  .about-cta h2 {
+    font-size: 30px;
+  }
+}

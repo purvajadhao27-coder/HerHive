@@ -1,0 +1,297 @@
+
+/* General Home Page */
+.section-space {
+  padding: 75px 0;
+}
+
+.home-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.home-heading > p {
+  color: #B77B7E;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.home-heading h2 {
+  color: #42252B;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.home-heading span {
+  color: #777;
+  font-size: 14px;
+}
+
+/* Hero Section */
+.home-hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 70px 9%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(45, 24, 29, 0.75),
+      rgba(45, 24, 29, 0.12)
+    ),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b')
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 520px;
+  color: white;
+}
+
+.hero-label {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #F5E5DC;
+}
+
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 1.05;
+  margin: 20px 0;
+  letter-spacing: 2px;
+}
+
+.hero-description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #FFF8F4;
+  margin-bottom: 30px;
+}
+
+.hero-btn,
+.collection-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #642B3B;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-size: 12px;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover,
+.collection-btn:hover {
+  background: #B77B7E;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(100, 43, 59, 0.25);
+}
+
+/* Category Cards */
+.home-category {
+  background: #FFF8F4;
+}
+
+.category-card {
+  display: block;
+  text-decoration: none;
+  background: white;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(66, 37, 43, 0.12);
+}
+
+.category-image {
+  height: 260px;
+  overflow: hidden;
+  background: #F5E5DC;
+}
+
+.category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.category-card:hover img {
+  transform: scale(1.06);
+}
+
+.category-info {
+  padding: 18px;
+  text-align: center;
+}
+
+.category-info h4 {
+  color: #642B3B;
+  font-family: Georgia, serif;
+  margin-bottom: 5px;
+}
+
+.category-info p {
+  color: #777;
+  font-size: 13px;
+}
+
+.category-info span {
+  color: #B77B7E;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Featured Products */
+.featured-section {
+  background: white;
+}
+
+.home-product-card {
+  height: 100%;
+  transition: 0.3s;
+}
+
+.home-product-card:hover {
+  transform: translateY(-5px);
+}
+
+.home-product-image {
+  height: 250px;
+  background: #FFF8F4;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.home-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.home-product-card:hover img {
+  transform: scale(1.06);
+}
+
+.home-product-info {
+  padding: 15px 5px;
+}
+
+.home-product-info p {
+  color: #B77B7E;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.home-product-info h5 {
+  color: #42252B;
+  font-size: 15px;
+}
+
+.home-product-info h6 {
+  color: #642B3B;
+  font-weight: 600;
+}
+
+/* Promotional Banner */
+.home-promo {
+  padding: 75px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #642B3B, #42252B);
+  color: white;
+}
+
+.home-promo p {
+  color: #E7BDB8;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.home-promo h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.home-promo span {
+  color: #F5E5DC;
+  font-size: 14px;
+}
+
+.home-promo a {
+  display: inline-block;
+  margin-top: 22px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 1px solid #D6AD85;
+  padding-bottom: 5px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* Why Choose HerHive */
+.why-herhive {
+  background: #FFF8F4;
+}
+
+.why-herhive i {
+  font-size: 32px;
+  color: #B77B7E;
+}
+
+.why-herhive h5 {
+  color: #642B3B;
+  margin-top: 15px;
+}
+
+.why-herhive .col-md-4 p {
+  color: #777;
+  font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-hero {
+    min-height: 450px;
+    padding: 50px 7%;
+    background-position: center;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .home-heading h2 {
+    font-size: 29px;
+  }
+
+  .category-image {
+    height: 190px;
+  }
+
+  .home-product-image {
+    height: 190px;
+  }
+
+  .home-promo h2 {
+    font-size: 32px;
+  }
+
+  .section-space {
+    padding: 55px 0;
+  }
+}

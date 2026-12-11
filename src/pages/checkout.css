@@ -1,0 +1,101 @@
+
+/* Checkout page */
+.checkout-page {
+  background: #fff8f4;
+  color: #42252b;
+  padding: 40px 20px;
+  min-height: 80vh;
+}
+
+/* Main heading */
+.checkout-page h1 {
+  text-align: center;
+  color: #642b3b;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 30px;
+}
+
+/* Checkout sections */
+.checkout-section {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(66, 37, 43, 0.08);
+}
+
+/* Section headings */
+.checkout-section h2 {
+  color: #642b3b;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Customer input fields */
+.checkout-section input:not([type="radio"]),
+.checkout-section textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ead6d1;
+  border-radius: 7px;
+  outline: none;
+}
+
+/* Input focus */
+.checkout-section input:focus,
+.checkout-section textarea:focus {
+  border-color: #a66b73;
+}
+
+/* Order products */
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0ded8;
+}
+
+/* Total amount */
+.checkout-section h3 {
+  text-align: right;
+  color: #642b3b;
+  margin-top: 20px;
+}
+
+/* Payment options */
+.payment-option {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+/* Place order button */
+.place-order-btn {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #642b3b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.place-order-btn:hover {
+  background: #a66b73;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .checkout-section {
+    padding: 18px;
+  }
+}

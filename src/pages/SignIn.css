@@ -1,0 +1,99 @@
+
+/* Sign In Page */
+.signin-section {
+  min-height: 75vh;
+  background: #FFF8F4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 15px;
+}
+
+.signin-card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(66, 37, 43, 0.12);
+}
+
+.signin-logo {
+  color: #642B3B;
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.signin-tagline {
+  text-align: center;
+  color: #B77B7E;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.signin-card h2 {
+  color: #42252B;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.signin-description,
+.signin-note {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+}
+
+.signin-card form {
+  margin-top: 25px;
+}
+
+.signin-card label {
+  display: block;
+  color: #42252B;
+  margin: 14px 0 7px;
+  font-size: 14px;
+}
+
+.signin-card input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #E5D5D1;
+  border-radius: 8px;
+  outline: none;
+}
+
+.signin-card input:focus {
+  border-color: #642B3B;
+  box-shadow: 0 0 0 3px rgba(100, 43, 59, 0.1);
+}
+
+/* Premium Sign In Button */
+.signin-submit {
+  width: 100%;
+  margin-top: 25px;
+  padding: 13px;
+  background: linear-gradient(135deg, #642B3B, #8A4659);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.signin-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(100, 43, 59, 0.25);
+}
+
+.signin-note {
+  margin-top: 20px;
+}
+
+@media (max-width: 576px) {
+  .signin-card {
+    padding: 28px 22px;
+  }
+}
